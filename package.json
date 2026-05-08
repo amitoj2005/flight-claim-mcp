@@ -1,0 +1,27 @@
+{
+  "name": "flight-claim-mcp",
+  "version": "1.0.0",
+  "description": "Free, open-source MCP server for claiming EU261, UK261, APPR, and US DOT flight compensation",
+  "type": "module",
+  "bin": {
+    "flight-claim-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "flight", "compensation", "eu261", "travel", "claude"],
+  "license": "MIT"
+}
